@@ -1,0 +1,234 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+body {
+    background-color: #D9D9D9;
+}
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+#head {
+    background-color: #FFFFFF;
+    padding: 10px 0px;
+}
+#nav-p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.name h2 {
+    font-size: 32px;
+    font-weight: bold;
+    line-height: 30px;
+}
+ul li *{
+    margin-right: 40px;
+}
+ul li {
+    list-style: none;
+    
+}
+ul li a {
+    text-decoration: none;
+    border-radius: 4px;
+     padding: 8px 20px;
+    transition: 1s;
+     
+}
+ul li a:hover {
+    background-color: burlywood;
+}
+.logo img {
+    width: 60px;
+ border-radius: 50%;
+ line-height: 1.4px;
+    
+}
+
+
+/* hero section code hare  */
+#hero {
+  background-image: linear-gradient(#FFE6FD,#E0F8F5,#627382);
+  height: 100vh;
+  padding-top: 150px;
+  margin-bottom: 50px;
+}
+.hero-contant *{
+    text-align: center;
+    margin-bottom: 15px;
+}
+.hero-contant h1 {
+    font-size: 55px;
+}
+.hero-contant p {
+    color: #627382;
+}
+.hero-btn {
+    background-color: #632EE3;
+    color: white;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.icon input {
+    width: 400px;
+    padding: 12px 10px;
+    border: none;
+    border-top-left-radius: 100px;
+    border-bottom-left-radius: 100px;
+}
+.icon i {
+    background-color: #632EE3;
+    width: 50px;
+    padding: 11px 0px;
+    border-top-right-radius: 100px;
+    border-bottom-right-radius: 100px;
+}
+/* recent section code hare  */
+#recent {
+    margin-bottom: 40px;
+}
+.recent-head h2 {
+    text-align: center;
+    margin: 50px 0px;
+    font-weight: bold;
+    font-size: 40px;
+}
+.recent-p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+.recent-box {
+    width: 400px;
+    background-color: #FFFFFF;
+    padding: 20px; 
+    border-radius: 10px;
+    overflow: hidden;
+}
+.recent-box *{
+    margin-bottom: 15px;
+}
+.recent-box img {
+    width: 400px;
+    max-width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.5s;
+}
+.recent-box img:hover {
+    transform: scale(1.3);
+}
+.card-btn button {
+    /* background-color: deeppink;  */
+    width: 100%;
+    padding: 10px 0px;
+    background-color: rgb(230, 21, 91);
+    border: none;
+    border-radius: 4px;
+    color: #FFFFFF;
+}
+#foter {
+    background-color: #001931;
+}
+/* footer section code hare  */
+#foter-p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 80px;
+}
+.foter-box p {
+    color: #FFFFFF;
+    margin-bottom: 15px;
+
+}
+.foter-box h2 {
+    color: #D9D9D9;
+    margin-bottom: 25px;
+}
+#social-icon {
+    display: flex;
+    gap: 30px;
+    font-size: 30px;
+}
+
+
+
+
+
+
+
+
+/* responsive desing code hare  */
+@media screen and (max-width: 1200px){
+    .container {
+         width: 90%;
+         margin: 0 auto;
+    }
+    ul li *{
+    margin-right: 10px;
+    }
+    .recent-p {
+        flex-direction: column;
+        
+    }
+    .recent-box {
+        width: 100%;
+        text-align: center;
+    }
+}
+@media screen and (max-width: 1024px){
+      .container {
+         width: 95%;
+         margin: 0 auto;
+    }
+    ul {
+        display: none;
+    }
+    #foter-p {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+@media screen and (max-width: 690px){
+       .container {
+         width: 98%;
+         margin: 0 auto;
+    }
+    .hero-contant p  {
+        padding: 0px 50px;
+    }
+    .hero-contant h1 {
+    font-size: 30px;
+    }
+    .icon input {
+        width: 200px;
+    }
+    #hero  {
+        padding-top: 80px;
+    }
+    #foter-p {
+        flex-direction: column;
+        padding-bottom: 20px;
+    }
+    .foter-box {
+        text-align: center;
+    }
+    #last {
+        font-size: 10px;
+    }
+    .recent-box img  {
+        width: 100%;
+    }
+   
+  
+}
